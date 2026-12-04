@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "M Study Tracker – Class 10 CBSE",
+  "short_name": "M Study",
+  "description": "Offline-capable Class 10 CBSE 2026–27 study planner, syllabus tracker, science practical lab, virtual physics lab, notes, board exam prep, and Pomodoro focus tracker.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#1D4ED8",
+  "orientation": "portrait-primary",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

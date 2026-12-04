@@ -1,0 +1,216 @@
+import type { SubjectSyllabus, SyllabusMetadata } from '../types/study';
+
+export const OFFICIAL_SYLLABUS_METADATA: SyllabusMetadata = {
+  academicSession: '2026–27',
+  board: 'CBSE Class 10',
+  sourceName: 'CBSE Academic Secondary Curriculum 2026–27 (cbseacademic.nic.in)',
+  sourceUrl: 'https://cbseacademic.nic.in/curriculum_2027.html',
+  lastVerifiedDate: '2026-12-03',
+  notes:
+    'Aligned with official CBSE Class 10 2026–27 curriculum (80 marks Board Theory + 20 marks Internal Assessment / Practical Work). Board Exam, Formative-only, Internal Assessment, and Practical chapters are explicitly distinguished.',
+};
+
+/**
+ * Creates a clean zero-state official CBSE Class 10 2026–27 syllabus where EVERY chapter
+ * begins as 'not_started'. Never pre-fills completed progress for real users.
+ */
+export function createOfficialCbseSyllabus(): SubjectSyllabus[] {
+  return [
+    {
+      id: 'math-041',
+      code: '041',
+      name: 'Mathematics Standard',
+      nameHi: 'गणित (मानक)',
+      shortName: 'Maths',
+      shortNameHi: 'गणित',
+      theoryMarks: 80,
+      internalMarks: 20,
+      officialSourceUrl: 'https://cbseacademic.nic.in/web_material/CurriculumMain27/Sec/Maths_Sec_2026-27.pdf',
+      practicalNote: '20 Marks Internal Assessment: Pen Paper & Multiple Assessment (10), Portfolio (5), Lab Practical Activities (5).',
+      chapters: [
+        { id: 'math-1', unit: 'Unit I: Number Systems', title: 'Real Numbers', titleHi: 'वास्तविक संख्याएँ', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'math-2', unit: 'Unit II: Algebra', title: 'Polynomials', titleHi: 'बहुपद', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'math-3', unit: 'Unit II: Algebra', title: 'Pair of Linear Equations in Two Variables', titleHi: 'दो चर वाले रैखिक समीकरण युग्म', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'math-4', unit: 'Unit II: Algebra', title: 'Quadratic Equations', titleHi: 'द्विघात समीकरण', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'math-5', unit: 'Unit II: Algebra', title: 'Arithmetic Progressions', titleHi: 'समांतर श्रेढ़ियाँ', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'math-6', unit: 'Unit III: Coordinate Geometry', title: 'Coordinate Geometry', titleHi: 'निर्देशांक ज्यामिति', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'math-7', unit: 'Unit IV: Geometry', title: 'Triangles', titleHi: 'त्रिभुज', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'math-8', unit: 'Unit IV: Geometry', title: 'Circles', titleHi: 'वृत्त', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'math-9', unit: 'Unit V: Trigonometry', title: 'Introduction to Trigonometry', titleHi: 'त्रिकोणमिति का परिचय', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'math-10', unit: 'Unit V: Trigonometry', title: 'Some Applications of Trigonometry', titleHi: 'त्रिकोणमिति के कुछ अनुप्रयोग', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'math-11', unit: 'Unit VI: Mensuration', title: 'Areas Related to Circles', titleHi: 'वृत्तों से संबंधित क्षेत्रफल', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'math-12', unit: 'Unit VI: Mensuration', title: 'Surface Areas and Volumes', titleHi: 'पृष्ठीय क्षेत्रफल और आयतन', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'math-13', unit: 'Unit VII: Statistics & Probability', title: 'Statistics', titleHi: 'सांख्यिकी', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'math-14', unit: 'Unit VII: Statistics & Probability', title: 'Probability', titleHi: 'प्रायिकता', assessmentCategory: 'board', status: 'not_started' },
+      ],
+    },
+    {
+      id: 'sci-086',
+      code: '086',
+      name: 'Science',
+      nameHi: 'विज्ञान',
+      shortName: 'Science',
+      shortNameHi: 'विज्ञान',
+      theoryMarks: 80,
+      internalMarks: 20,
+      officialSourceUrl: 'https://cbseacademic.nic.in/web_material/CurriculumMain27/Sec/Science_Sec_2026-27.pdf',
+      practicalNote: '20 Marks Internal Assessment includes Practical Work (15 mandatory experiments in Science Practical Lab), Portfolio & Periodic Tests.',
+      chapters: [
+        { id: 'sci-1', unit: 'Unit I: Chemical Substances – Nature and Behaviour', title: 'Chemical Reactions and Equations', titleHi: 'रासायनिक अभिक्रियाएँ एवं समीकरण', assessmentCategory: 'board', assessmentNote: 'Includes Practical: Reaction types', status: 'not_started' },
+        { id: 'sci-2', unit: 'Unit I: Chemical Substances – Nature and Behaviour', title: 'Acids, Bases and Salts', titleHi: 'अम्ल, क्षारक एवं लवण', assessmentCategory: 'board', assessmentNote: 'Includes Practicals: pH of samples & Properties of HCl/NaOH', status: 'not_started' },
+        { id: 'sci-3', unit: 'Unit I: Chemical Substances – Nature and Behaviour', title: 'Metals and Non-metals', titleHi: 'धातु एवं अधातु', assessmentCategory: 'board', assessmentNote: 'Includes Practical: Reactivity of Zn, Fe, Cu, Al', status: 'not_started' },
+        { id: 'sci-4', unit: 'Unit I: Chemical Substances – Nature and Behaviour', title: 'Carbon and its Compounds', titleHi: 'कार्बन एवं उसके यौगिक', assessmentCategory: 'board', assessmentNote: 'Includes Practicals: Ethanoic acid & Soap in soft/hard water', status: 'not_started' },
+        { id: 'sci-5', unit: 'Unit II: World of Living', title: 'Life Processes', titleHi: 'जैव प्रक्रम', assessmentCategory: 'board', assessmentNote: 'Includes Practicals: Stomata leaf peel & CO₂ in respiration', status: 'not_started' },
+        { id: 'sci-6', unit: 'Unit II: World of Living', title: 'Control and Coordination', titleHi: 'नियंत्रण एवं समन्वय', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'sci-7', unit: 'Unit II: World of Living', title: 'How do Organisms Reproduce?', titleHi: 'जीव जनन कैसे करते हैं?', assessmentCategory: 'board', assessmentNote: 'Includes Practicals: Binary fission, budding & Dicot embryo', status: 'not_started' },
+        { id: 'sci-8', unit: 'Unit II: World of Living', title: 'Heredity', titleHi: 'आनुवंशिकता', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'sci-9', unit: 'Unit III: Natural Phenomena', title: 'Light – Reflection and Refraction', titleHi: 'प्रकाश – परावर्तन तथा अपवर्तन', assessmentCategory: 'board', assessmentNote: 'Includes Practicals: Focal length (mirror/lens) & Glass slab', status: 'not_started' },
+        { id: 'sci-10', unit: 'Unit III: Natural Phenomena', title: 'The Human Eye and the Colourful World', titleHi: 'मानव नेत्र तथा रंगबिरंगा संसार', assessmentCategory: 'board', assessmentNote: 'Includes Practical: Refraction through glass prism', status: 'not_started' },
+        { id: 'sci-11', unit: 'Unit IV: Effects of Current', title: 'Electricity', titleHi: 'विद्युत', assessmentCategory: 'board', assessmentNote: 'Includes Practicals: Ohm’s law & Series/Parallel resistance', status: 'not_started' },
+        { id: 'sci-12', unit: 'Unit IV: Effects of Current', title: 'Magnetic Effects of Electric Current', titleHi: 'विद्युत धारा के चुंबकीय प्रभाव', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'sci-13', unit: 'Unit V: Natural Resources', title: 'Our Environment', titleHi: 'हमारा पर्यावरण', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'sci-14', unit: 'Practical Work (Internal Assessment)', title: 'CBSE Class 10 Laboratory Practicals (15 Experiments)', titleHi: 'सीबीएसई कक्षा 10 विज्ञान प्रयोगशाला प्रयोग (15 प्रयोग)', assessmentCategory: 'practical', assessmentNote: 'Assessed via Science Practical Lab & School Record', status: 'not_started' },
+      ],
+    },
+    {
+      id: 'sst-087',
+      code: '087',
+      name: 'Social Science',
+      nameHi: 'सामाजिक विज्ञान',
+      shortName: 'Social Sci',
+      shortNameHi: 'सा. विज्ञान',
+      theoryMarks: 80,
+      internalMarks: 20,
+      officialSourceUrl: 'https://cbseacademic.nic.in/web_material/CurriculumMain27/Sec/Social_Science_Sec_2026-27.pdf',
+      practicalNote: '20 Marks Internal Assessment: Periodic Assessment (5), Multiple Assessment (5), Portfolio (5), Subject Enrichment / Project Work (5).',
+      chapters: [
+        { id: 'sst-1', unit: 'History: India and the Contemporary World – II', title: 'The Rise of Nationalism in Europe', titleHi: 'यूरोप में राष्ट्रवाद का उदय', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'sst-2', unit: 'History: India and the Contemporary World – II', title: 'Nationalism in India', titleHi: 'भारत में राष्ट्रवाद', assessmentCategory: 'board', assessmentNote: 'Includes Map Pointing for Board Examination', status: 'not_started' },
+        { id: 'sst-3', unit: 'History: India and the Contemporary World – II', title: 'The Making of a Global World', titleHi: 'भूमंडलीकृत विश्व का बनना', assessmentCategory: 'board', assessmentNote: 'Subtopics 1 to 1.3 for Board Exam; rest Interdisciplinary Project', status: 'not_started' },
+        { id: 'sst-4', unit: 'History: India and the Contemporary World – II', title: 'The Age of Industrialisation', titleHi: 'औद्योगीकरण का युग', assessmentCategory: 'formative', assessmentNote: 'To be assessed in Periodic Assessment only (Not in Board Exam)', status: 'not_started' },
+        { id: 'sst-5', unit: 'History: India and the Contemporary World – II', title: 'Print Culture and the Modern World', titleHi: 'मुद्रण संस्कृति और आधुनिक दुनिया', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'sst-6', unit: 'Geography: Contemporary India – II', title: 'Resources and Development', titleHi: 'संसाधन एवं विकास', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'sst-7', unit: 'Geography: Contemporary India – II', title: 'Forest and Wildlife Resources', titleHi: 'वन एवं वन्य जीव संसाधन', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'sst-8', unit: 'Geography: Contemporary India – II', title: 'Water Resources', titleHi: 'जल संसाधन', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'sst-9', unit: 'Geography: Contemporary India – II', title: 'Agriculture', titleHi: 'कृषि', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'sst-10', unit: 'Geography: Contemporary India – II', title: 'Minerals and Energy Resources', titleHi: 'खनिज तथा ऊर्जा संसाधन', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'sst-11', unit: 'Geography: Contemporary India – II', title: 'Manufacturing Industries', titleHi: 'विनिर्माण उद्योग', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'sst-12', unit: 'Geography: Contemporary India – II', title: 'Lifelines of National Economy', titleHi: 'राष्ट्रीय अर्थव्यवस्था की जीवन रेखाएँ', assessmentCategory: 'internal', assessmentNote: 'Only Map Pointing for Board Exam; theory via Interdisciplinary Project', status: 'not_started' },
+        { id: 'sst-13', unit: 'Political Science: Democratic Politics – II', title: 'Power-sharing', titleHi: 'सत्ता की साझेदारी', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'sst-14', unit: 'Political Science: Democratic Politics – II', title: 'Federalism', titleHi: 'संघवाद', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'sst-15', unit: 'Political Science: Democratic Politics – II', title: 'Gender, Religion and Caste', titleHi: 'जाति, धर्म और लैंगिक मसले', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'sst-16', unit: 'Political Science: Democratic Politics – II', title: 'Political Parties', titleHi: 'राजनीतिक दल', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'sst-17', unit: 'Political Science: Democratic Politics – II', title: 'Outcomes of Democracy', titleHi: 'लोकतंत्र के परिणाम', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'sst-18', unit: 'Economics: Understanding Economic Development', title: 'Development', titleHi: 'विकास', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'sst-19', unit: 'Economics: Understanding Economic Development', title: 'Sectors of the Indian Economy', titleHi: 'भारतीय अर्थव्यवस्था के क्षेत्रक', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'sst-20', unit: 'Economics: Understanding Economic Development', title: 'Money and Credit', titleHi: 'मुद्रा और साख', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'sst-21', unit: 'Economics: Understanding Economic Development', title: 'Globalisation and the Indian Economy', titleHi: 'वैश्वीकरण और भारतीय अर्थव्यवस्था', assessmentCategory: 'board', assessmentNote: 'What is Globalisation & Factors enabling Globalisation for Board Exam', status: 'not_started' },
+        { id: 'sst-22', unit: 'Economics: Understanding Economic Development', title: 'Consumer Rights', titleHi: 'उपभोक्ता अधिकार', assessmentCategory: 'internal', assessmentNote: 'Project Work for Internal Assessment only', status: 'not_started' },
+      ],
+    },
+    {
+      id: 'eng-184',
+      code: '184',
+      name: 'English Language & Literature',
+      nameHi: 'अंग्रेज़ी भाषा एवं साहित्य',
+      shortName: 'English',
+      shortNameHi: 'अंग्रेज़ी',
+      theoryMarks: 80,
+      internalMarks: 20,
+      officialSourceUrl: 'https://cbseacademic.nic.in/web_material/CurriculumMain27/Sec/English_LL_2026-27.pdf',
+      practicalNote: '20 Marks Internal Assessment: Assessment of Listening & Speaking Skills (ALS), Portfolio & Periodic Tests.',
+      chapters: [
+        { id: 'eng-1', unit: 'First Flight – Prose', title: 'A Letter to God', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'eng-2', unit: 'First Flight – Prose', title: 'Nelson Mandela: Long Walk to Freedom', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'eng-3', unit: 'First Flight – Prose', title: 'Two Stories about Flying', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'eng-4', unit: 'First Flight – Prose', title: 'From the Diary of Anne Frank', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'eng-5', unit: 'First Flight – Prose', title: 'Glimpses of India', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'eng-6', unit: 'First Flight – Prose', title: 'Mijbil the Otter', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'eng-7', unit: 'First Flight – Prose', title: 'Madam Rides the Bus', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'eng-8', unit: 'First Flight – Prose', title: 'The Sermon at Benares', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'eng-9', unit: 'First Flight – Prose', title: 'The Proposal (Play)', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'eng-10', unit: 'First Flight – Poetry', title: 'Dust of Snow', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'eng-11', unit: 'First Flight – Poetry', title: 'Fire and Ice', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'eng-12', unit: 'First Flight – Poetry', title: 'A Tiger in the Zoo', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'eng-13', unit: 'First Flight – Poetry', title: 'How to Tell Wild Animals', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'eng-14', unit: 'First Flight – Poetry', title: 'The Ball Poem', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'eng-15', unit: 'First Flight – Poetry', title: 'Amanda!', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'eng-16', unit: 'First Flight – Poetry', title: 'The Trees', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'eng-17', unit: 'First Flight – Poetry', title: 'Fog', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'eng-18', unit: 'First Flight – Poetry', title: 'The Tale of Custard the Dragon', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'eng-19', unit: 'First Flight – Poetry', title: 'For Anne Gregory', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'eng-20', unit: 'Footprints Without Feet', title: 'A Triumph of Surgery', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'eng-21', unit: 'Footprints Without Feet', title: "The Thief's Story", assessmentCategory: 'board', status: 'not_started' },
+        { id: 'eng-22', unit: 'Footprints Without Feet', title: 'The Midnight Visitor', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'eng-23', unit: 'Footprints Without Feet', title: 'A Question of Trust', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'eng-24', unit: 'Footprints Without Feet', title: 'Footprints Without Feet', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'eng-25', unit: 'Footprints Without Feet', title: 'The Making of a Scientist', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'eng-26', unit: 'Footprints Without Feet', title: 'The Necklace', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'eng-27', unit: 'Footprints Without Feet', title: 'Bholi', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'eng-28', unit: 'Footprints Without Feet', title: 'The Book That Saved the Earth', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'eng-29', unit: 'Internal Assessment (ALS)', title: 'Assessment of Listening & Speaking Skills (ALS)', assessmentCategory: 'internal', assessmentNote: 'Internal School Evaluation', status: 'not_started' },
+      ],
+    },
+    {
+      id: 'hin-002',
+      code: '002',
+      name: 'Hindi Course A',
+      nameHi: 'हिन्दी पाठ्यक्रम – अ',
+      shortName: 'Hindi A',
+      shortNameHi: 'हिन्दी अ',
+      theoryMarks: 80,
+      internalMarks: 20,
+      officialSourceUrl: 'https://cbseacademic.nic.in/web_material/CurriculumMain27/Sec/Hindi_A_Sec_2026-27.pdf',
+      practicalNote: '20 Marks Internal Assessment: श्रवण तथा वाचन (Listening & Speaking), पोर्टफोलियो एवं सामयिक आकलन।',
+      chapters: [
+        { id: 'hin-1', unit: 'क्षितिज भाग-2 (काव्य खंड)', title: 'सूरदास – पद', titleHi: 'सूरदास – पद', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'hin-2', unit: 'क्षितिज भाग-2 (काव्य खंड)', title: 'तुलसीदास – राम-लक्ष्मण-परशुराम संवाद', titleHi: 'तुलसीदास – राम-लक्ष्मण-परशुराम संवाद', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'hin-3', unit: 'क्षितिज भाग-2 (काव्य खंड)', title: 'जयशंकर प्रसाद – आत्मकथ्य', titleHi: 'जयशंकर प्रसाद – आत्मकथ्य', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'hin-4', unit: 'क्षितिज भाग-2 (काव्य खंड)', title: "सूर्यकांत त्रिपाठी 'निराला' – उत्साह, अट नहीं रही है", titleHi: "सूर्यकांत त्रिपाठी 'निराला' – उत्साह, अट नहीं रही है", assessmentCategory: 'board', status: 'not_started' },
+        { id: 'hin-5', unit: 'क्षितिज भाग-2 (काव्य खंड)', title: 'नागार्जुन – यह दंतुरित मुस्कान, फसल', titleHi: 'नागार्जुन – यह दंतुरित मुस्कान, फसल', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'hin-6', unit: 'क्षितिज भाग-2 (काव्य खंड)', title: 'मंगलेश डबराल – संगतकार', titleHi: 'मंगलेश डबराल – संगतकार', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'hin-7', unit: 'क्षितिज भाग-2 (गद्य खंड)', title: 'स्वयं प्रकाश – नेताजी का चश्मा', titleHi: 'स्वयं प्रकाश – नेताजी का चश्मा', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'hin-8', unit: 'क्षितिज भाग-2 (गद्य खंड)', title: 'रामवृक्ष बेनीपुरी – बालगोबिन भगत', titleHi: 'रामवृक्ष बेनीपुरी – बालगोबिन भगत', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'hin-9', unit: 'क्षितिज भाग-2 (गद्य खंड)', title: 'यशपाल – लखनवी अंदाज़', titleHi: 'यशपाल – लखनवी अंदाज़', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'hin-10', unit: 'क्षितिज भाग-2 (गद्य खंड)', title: 'मन्नू भंडारी – एक कहानी यह भी', titleHi: 'मन्नू भंडारी – एक कहानी यह भी', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'hin-11', unit: 'क्षितिज भाग-2 (गद्य खंड)', title: 'यतीन्द्र मिश्र – नौबतखाने में इबादत', titleHi: 'यतीन्द्र मिश्र – नौबतखाने में इबादत', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'hin-12', unit: 'क्षितिज भाग-2 (गद्य खंड)', title: 'भदंत आनंद कौसल्यायन – संस्कृति', titleHi: 'भदंत आनंद कौसल्यायन – संस्कृति', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'hin-13', unit: 'कृतिका भाग-2 (पूरक पाठ्यपुस्तक)', title: 'शिवपूजन सहाय – माता का अँचल', titleHi: 'शिवपूजन सहाय – माता का अँचल', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'hin-14', unit: 'कृतिका भाग-2 (पूरक पाठ्यपुस्तक)', title: 'मधु कांकरिया – साना-साना हाथ जोड़ि...', titleHi: 'मधु कांकरिया – साना-साना हाथ जोड़ि...', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'hin-15', unit: 'कृतिका भाग-2 (पूरक पाठ्यपुस्तक)', title: 'अज्ञेय – मैं क्यों लिखता हूँ?', titleHi: 'अज्ञेय – मैं क्यों लिखता हूँ?', assessmentCategory: 'board', status: 'not_started' },
+        { id: 'hin-16', unit: 'आंतरिक मूल्यांकन (Internal Assessment)', title: 'श्रवण तथा वाचन कौशल एवं परियोजना कार्य', titleHi: 'श्रवण तथा वाचन कौशल एवं परियोजना कार्य', assessmentCategory: 'internal', assessmentNote: 'Internal School Evaluation (20 Marks)', status: 'not_started' },
+      ],
+    },
+  ];
+}
+
+/**
+ * Populated syllabus strictly for isolated Demo Mode sandbox.
+ */
+export function createDemoSyllabusWithProgress(): SubjectSyllabus[] {
+  const completedIds = new Set([
+    'math-1', 'math-2', 'math-3', 'math-4',
+    'sci-1', 'sci-2', 'sci-5', 'sci-9',
+    'sst-1', 'sst-6', 'sst-13', 'sst-18',
+    'eng-1', 'eng-2', 'eng-10', 'eng-20',
+    'hin-1', 'hin-7',
+  ]);
+  const inProgressIds = new Set([
+    'math-5', 'math-9',
+    'sci-3', 'sci-11',
+    'sst-2', 'eng-3', 'hin-2',
+  ]);
+
+  return createOfficialCbseSyllabus().map((subj) => ({
+    ...subj,
+    chapters: subj.chapters.map((ch) => ({
+      ...ch,
+      status: completedIds.has(ch.id)
+        ? 'completed'
+        : inProgressIds.has(ch.id)
+          ? 'in_progress'
+          : 'not_started',
+      completedAt: completedIds.has(ch.id) ? '2026-11-28T10:00:00.000Z' : undefined,
+    })),
+  }));
+}

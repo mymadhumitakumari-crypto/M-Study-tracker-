@@ -1,0 +1,6 @@
+{
+  "name": "M Study Tracker – Class 10 CBSE",
+  "description": "Mobile-first study planner, CBSE 2026–27 syllabus tracker, chapter notes, MCQ practice, Pomodoro timer, and progress tracker for Class 10 CBSE students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
